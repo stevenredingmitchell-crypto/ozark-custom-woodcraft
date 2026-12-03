@@ -65,7 +65,7 @@ p { margin: 0; }
 .lead { font-size: 19px; color: #DDD2C2; max-width: 520px; }
 
 /* Photos and placeholders */
-.photo { width: 100%; border-radius: 6px; object-fit: cover; }
+.photo { width: 100%; height: auto; border-radius: 6px; object-fit: cover; }
 .hero-photo { aspect-ratio: 4 / 5; max-width: 420px; justify-self: end; box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35); }
 .about-photo { aspect-ratio: 5 / 4; }
 .placeholder { background: repeating-linear-gradient(100deg, #D9C7A8 0 14px, #CFBB98 14px 22px, #D6C2A0 22px 40px); display: flex; align-items: flex-end; padding: 20px; }
